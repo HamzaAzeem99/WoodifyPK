@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bespoke Custom Sofa Builder & Quote | Woodify PK</title>
+  <meta name="description" content="Design a custom-made sofa tailored to your exact room dimensions, Sheesham or Ashwood frame, and Turkish fabric swatch with Woodify PK.">
+  <link rel="canonical" href="https://woodifypk.vercel.app/bespoke.html">
+  <link rel="icon" href="assets/images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo"><img src="assets/images/logo.jpg" alt="Woodify PK Logo" width="48" height="48"><span class="brand-name">WOODIFY<span>PK</span></span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="collections.html">Collections</a></li>
+          <li><a href="bespoke.html" class="active">Bespoke Studio</a></li>
+          <li><a href="about.html">Craftsmanship</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="cart-btn" onclick="toggleCart(true)">Bag <span class="cart-badge">0</span></button>
+        <button class="mobile-toggle" aria-label="Toggle Menu">☰</button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Bespoke Studio</span></nav>
+        <h1>Custom Made-to-Order Studio</h1>
+        <p style="color:var(--text-muted);max-width:62ch;margin-top:0.75rem;">Have a Pinterest reference or specific drawing-room measurement? Configure your seating layout below for an instant workshop estimate.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container split-layout">
+        <form id="bespoke-form" style="background:var(--bg-surface);padding:clamp(1.5rem,2.5vw,2.5rem);border-radius:var(--radius-md);border:1px solid var(--border-glass);">
+          <h2 style="margin-bottom:1.25rem;">Configure Your Piece</h2>
+          <div class="form-group">
+            <label for="b-size">Seating Configuration</label>
+            <select id="b-size" class="form-control">
+              <option value="95000">2-Seater Loveseat (64"–68" Width)</option>
+              <option value="135000" selected>3-Seater Sofa (84"–90" Width)</option>
+              <option value="215000">L-Shape Corner Sectional (110" × 70")</option>
+              <option value="275000">5-Seater Full Drawing Room Set (3+1+1)</option>
+              <option value="320000">U-Shape Family Lounge Sectional</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="b-wood">Frame & Base Timber</label>
+            <select id="b-wood" class="form-control">
+              <option value="0">Seasoned Solid Kikar Frame (Standard)</option>
+              <option value="18000">Pure Solid Sheesham Frame + Exposed Walnut Legs</option>
+              <option value="24000">Solid Ashwood + Brushed Brass Plinth Base</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="b-fabric">Upholstery Tier</label>
+            <select id="b-fabric" class="form-control">
+              <option value="0">Matte Suede Velvet / Turkish Chenille</option>
+              <option value="14000">Wide-Wale Corduroy / Belgian Linen Weave</option>
+              <option value="22000">Heavy Textured Bouclé / Top-Coat Leatherette</option>
+            </select>
+          </div>
+          <div class="form-group"><label for="b-name">Your Full Name</label><input type="text" id="b-name" class="form-control" placeholder="e.g. Ayesha Khan" required></div>
+          <div class="form-group"><label for="b-city">Delivery City</label><input type="text" id="b-city" class="form-control" placeholder="Lahore / Karachi / Islamabad / Faisalabad" required></div>
+          <div class="form-group"><label for="b-notes">Custom Dimensions or Reference Notes</label><textarea id="b-notes" rows="3" class="form-control" placeholder="Share exact wall dimensions, preferred color shade, or Instagram post reference..."></textarea></div>
+          <div style="background:var(--bg-elevated);padding:1rem 1.25rem;border-radius:var(--radius-sm);border:1px solid var(--border-subtle);display:flex;justify-content:space-between;align-items:center;margin-bottom:1.25rem;">
+            <span style="font-size:0.9rem;color:var(--text-muted);">Estimated Workshop Quote:</span>
+            <strong id="b-estimate" style="font-size:1.35rem;color:var(--copper-light);">PKR 135,000</strong>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Send Custom Spec via WhatsApp</button>
+        </form>
+        <div>
+          <span class="eyebrow">How Bespoke Works</span>
+          <h2>From Your Floorplan to Your Living Room</h2>
+          <div style="display:grid;gap:1.25rem;margin-top:1.5rem;">
+            <div class="pillar-card"><h3>1. Digital Swatch & Design Consultation</h3><p style="color:var(--text-muted);margin-top:0.4rem;">Send us a photo of your room or inspiration design on Instagram (@woodifypk_) or WhatsApp for fabric and proportion recommendations.</p></div>
+            <div class="pillar-card"><h3>2. Solid Timber Frame & Foam Build</h3><p style="color:var(--text-muted);margin-top:0.4rem;">Our master carpenters construct the kiln-dried frame and share work-in-progress photos before upholstery begins.</p></div>
+            <div class="pillar-card"><h3>3. Protected Nationwide Dispatch</h3><p style="color:var(--text-muted);margin-top:0.4rem;">Multi-layer foam and waterproof wrapping ensures spotless delivery to your doorstep anywhere in Pakistan.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-bottom"><span>© 2026 Woodify PK • pkwoodify@gmail.com</span><span>Custom Furniture Made in Pakistan</span></div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

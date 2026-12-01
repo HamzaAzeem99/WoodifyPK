@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sofa Specifications & Custom Fabrics | Woodify PK</title>
+  <meta name="description" content="Customize upholstery swatches, view solid wood frame specifications, and order handcrafted sofas directly from Woodify PK.">
+  <link rel="canonical" href="https://woodifypk.vercel.app/product.html">
+  <link rel="icon" href="assets/images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo"><img src="assets/images/logo.jpg" alt="Woodify PK Logo" width="48" height="48"><span class="brand-name">WOODIFY<span>PK</span></span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="collections.html" class="active">Collections</a></li>
+          <li><a href="bespoke.html">Bespoke Studio</a></li>
+          <li><a href="about.html">Craftsmanship</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="cart-btn" onclick="toggleCart(true)">Bag <span class="cart-badge">0</span></button>
+        <button class="mobile-toggle" aria-label="Toggle Menu">☰</button>
+      </div>
+    </div>
+  </header>
+  <main id="product-detail-root" class="section">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> <span>/</span> <a href="collections.html">Collections</a> <span>/</span> <span id="pd-breadcrumb">Product</span></nav>
+      <div class="split-layout" style="margin-top:1.5rem;">
+        <div style="border-radius:var(--radius-lg);overflow:hidden;border:1px solid var(--border-subtle);">
+          <img id="pd-img" src="assets/images/sofa-ivory-loveseat.jpg" alt="Woodify PK Sofa" style="width:100%;aspect-ratio:1/1;object-fit:cover;">
+        </div>
+        <div>
+          <span id="pd-cat" class="eyebrow">Category</span>
+          <h1 id="pd-title" style="font-size:clamp(1.75rem,3vw,2.85rem);">Loading...</h1>
+          <div id="pd-price" class="price" style="font-size:1.5rem;margin-block:0.85rem 1.25rem;">PKR 0</div>
+          <p id="pd-desc" style="color:var(--text-muted);margin-bottom:1.75rem;"></p>
+          <div style="margin-bottom:1.75rem;">
+            <div style="font-size:0.85rem;font-weight:600;margin-bottom:0.65rem;">Select Upholstery Shade: <span id="selected-swatch-label" style="color:var(--copper-light);">As Shown (Signature)</span></div>
+            <div class="swatch-row">
+              <button class="swatch active" data-color="As Shown (Signature)" style="background:#d9d4cb;" title="Signature"></button>
+              <button class="swatch" data-color="Ivory Belgian Linen" style="background:#f2eee6;" title="Ivory Linen"></button>
+              <button class="swatch" data-color="Sage Chenille Corduroy" style="background:#8e988c;" title="Sage Corduroy"></button>
+              <button class="swatch" data-color="Midnight Navy Leatherette" style="background:#233146;" title="Midnight Navy"></button>
+              <button class="swatch" data-color="Charcoal Matte Velvet" style="background:#292a2e;" title="Charcoal Velvet"></button>
+              <button class="swatch" data-color="Walnut Espresso" style="background:#4b382e;" title="Espresso"></button>
+              <button class="swatch" data-color="Dusty Blush Chenille" style="background:#c99297;" title="Dusty Blush"></button>
+            </div>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:1rem;margin-bottom:2rem;">
+            <button id="pd-add-btn" class="btn btn-primary">Add to Order Bag</button>
+            <a href="bespoke.html" class="btn btn-outline">Request Custom Size</a>
+          </div>
+          <div style="background:var(--bg-surface);border:1px solid var(--border-glass);border-radius:var(--radius-md);padding:1.25rem;">
+            <h3 style="font-size:1.1rem;margin-bottom:0.85rem;">Technical Specifications</h3>
+            <ul style="list-style:none;display:grid;gap:0.65rem;font-size:0.9rem;color:var(--text-muted);">
+              <li><strong style="color:var(--text-primary);">Dimensions:</strong> <span id="pd-dim"></span></li>
+              <li><strong style="color:var(--text-primary);">Internal Structure:</strong> <span id="pd-frame"></span></li>
+              <li><strong style="color:var(--text-primary);">Default Fabric:</strong> <span id="pd-fabric"></span></li>
+              <li><strong style="color:var(--text-primary);">Production Lead Time:</strong> 12–16 Working Days</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <div id="drawer-backdrop" class="drawer-backdrop" onclick="toggleCart(false)"></div>
+  <aside id="cart-drawer" class="cart-drawer">
+    <div style="display:flex;justify-content:space-between;align-items:center;padding-bottom:1rem;border-bottom:1px solid var(--border-glass);">
+      <h3>Your Order Bag</h3>
+      <button onclick="toggleCart(false)" style="background:none;border:none;color:var(--text-primary);font-size:1.3rem;cursor:pointer;">✕</button>
+    </div>
+    <div id="cart-items-list" style="flex:1;overflow-y:auto;"></div>
+    <div style="padding-top:1rem;border-top:1px solid var(--border-glass);">
+      <div style="display:flex;justify-content:space-between;margin-bottom:1rem;font-weight:700;"><span>Estimated Total</span><span id="cart-total-price" style="color:var(--copper-light);">PKR 0</span></div>
+      <button class="btn btn-primary" style="width:100%;" onclick="checkoutViaWhatsApp()">Order via WhatsApp</button>
+    </div>
+  </aside>
+  <footer class="site-footer">
+    <div class="container footer-bottom"><span>© 2026 Woodify PK • Custom Furniture Studio Pakistan</span><a href="collections.html">← Back to All Sofas</a></div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

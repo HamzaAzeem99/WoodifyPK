@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sofa & Living Room Collections | Woodify PK</title>
+  <meta name="description" content="Browse Woodify PK's full catalog of 3-seater sofas, L-shaped corduroy sectionals, velvet loveseats, and statement couches with custom upholstery options.">
+  <link rel="canonical" href="https://woodifypk.vercel.app/collections.html">
+  <meta property="og:title" content="Sofa & Living Room Collections | Woodify PK">
+  <meta property="og:description" content="Explore modern 3-seaters, L-shape sectionals, and compact studio loveseats handcrafted in Pakistan.">
+  <meta property="og:image" content="https://woodifypk.vercel.app/assets/images/sofa-cream-3seater.jpg">
+  <link rel="icon" href="assets/images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="top-bar">Every Design Can Be Customized in Size, Seater Count & Fabric Shade</div>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo"><img src="assets/images/logo.jpg" alt="Woodify PK Logo" width="48" height="48"><span class="brand-name">WOODIFY<span>PK</span></span></a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="collections.html" class="active">Collections</a></li>
+          <li><a href="bespoke.html">Bespoke Studio</a></li>
+          <li><a href="about.html">Craftsmanship</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a href="bespoke.html" class="btn btn-outline">Custom Order</a>
+        <button class="cart-btn" onclick="toggleCart(true)">Bag <span class="cart-badge">0</span></button>
+        <button class="mobile-toggle" aria-label="Toggle Menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Collections</span></nav>
+        <h1>Signature Sofa Collections</h1>
+        <p style="color:var(--text-muted);max-width:60ch;margin-top:0.75rem;">Filter by seating silhouette below. Every piece is crafted fresh to your chosen fabric swatch and delivered nationwide.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" role="tablist" aria-label="Filter Sofas by Category">
+          <button class="filter-btn active" data-filter="all">All Pieces (8)</button>
+          <button class="filter-btn" data-filter="3-seaters">3-Seater Sofas</button>
+          <button class="filter-btn" data-filter="sectionals">L-Shape Sectionals</button>
+          <button class="filter-btn" data-filter="loveseats">2-Seater Loveseats</button>
+          <button class="filter-btn" data-filter="statement">Statement Pieces</button>
+        </div>
+        <div id="catalog-grid" class="product-grid"></div>
+      </div>
+    </section>
+  </main>
+  <div id="drawer-backdrop" class="drawer-backdrop" onclick="toggleCart(false)"></div>
+  <aside id="cart-drawer" class="cart-drawer">
+    <div style="display:flex;justify-content:space-between;align-items:center;padding-bottom:1rem;border-bottom:1px solid var(--border-glass);">
+      <h3>Your Order Bag</h3>
+      <button onclick="toggleCart(false)" style="background:none;border:none;color:var(--text-primary);font-size:1.3rem;cursor:pointer;">✕</button>
+    </div>
+    <div id="cart-items-list" style="flex:1;overflow-y:auto;"></div>
+    <div style="padding-top:1rem;border-top:1px solid var(--border-glass);">
+      <div style="display:flex;justify-content:space-between;margin-bottom:1rem;font-weight:700;"><span>Estimated Total</span><span id="cart-total-price" style="color:var(--copper-light);">PKR 0</span></div>
+      <button class="btn btn-primary" style="width:100%;" onclick="checkoutViaWhatsApp()">Order via WhatsApp</button>
+    </div>
+  </aside>
+  <footer class="site-footer">
+    <div class="container footer-bottom"><span>© 2026 Woodify PK (pkwoodify@gmail.com)</span><a href="https://www.instagram.com/woodifypk_/" target="_blank" rel="noopener">Follow @woodifypk_ on Instagram</a></div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
