@@ -219,7 +219,7 @@ function initBespokeEstimator() {
       `• Config: ${sizeEl.options[sizeEl.selectedIndex].text}\n• Frame: ${woodEl.options[woodEl.selectedIndex].text}\n` +
       `• Fabric: ${fabricEl.options[fabricEl.selectedIndex].text}\n• Est. Budget: ${estimateEl.textContent}\n• Notes: ${notes}`
     );
-    window.open(`https://wa.me/923000000000?text=${msg}`, "_blank");
+    window.open(`https://wa.me/923348595465?text=${msg}`, "_blank");
   });
 }
 
@@ -284,5 +284,5 @@ function checkoutViaWhatsApp() {
   const lines = cart.map((c, i) => `${i + 1}. ${c.name} (${c.variant}) × ${c.qty} — ${formatPKR(c.price * c.qty)}`);
   const total = cart.reduce((s, c) => s + c.price * c.qty, 0);
   const msg = encodeURIComponent(`Assalam-o-Alaikum Woodify PK! I want to order:\n\n${lines.join("\n")}\n\nTotal Estimate: ${formatPKR(total)}`);
-  window.open(`https://wa.me/923000000000?text=${msg}`, "_blank");
+  window.open(`https://wa.me/923348595465?text=${msg}`, "_blank");
 }
